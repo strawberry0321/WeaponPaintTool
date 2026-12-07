@@ -1,3 +1,4 @@
+新版已经测试完成，大概12/9日发出来
 # WeaponPaintTool
 
 **本软件没有 Windows 数字签名，Windows 可能阻止启动。**
